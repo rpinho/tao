@@ -6,6 +6,8 @@
 
 Open-science hub indexing **44 certified records** for Terence Tao's [`teorth/optimizationproblems`](https://github.com/teorth/optimizationproblems) Table of Optimization Constants: **28 merged pull requests**, **5 live open pull requests**, and **11 certified pull requests in queue**.
 
+For the original master math archive (October-November 2026 certificates, arXiv conjecture packets, and `PAPER.md`), see **[`rpinho/math-certificates`](https://github.com/rpinho/math-certificates)**.
+
 Every recent certificate is backed by a pinned standalone certificate repository, dual zero-shared-code verifiers (`python3 -O`, `ast.Assert == 0`, strict negative controls), an independent blind clean-room adversarial referee audit (`VERDICT: ACCEPT`), and `scripts/check_pages.py` with 0 errors and 0 warnings.
 
 ---
